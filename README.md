@@ -8,7 +8,7 @@ Analyze customer behavior and order patterns.
 Identify top-performing products, categories, and regions.
 
 Build Power BI dashboards for real-time insights.
-what is this
+this will be a new change
 Apply RFM analysis, cohort retention, and forecasting.
 
 ### Step 2 — Initial Data Exploration
