@@ -4,6 +4,7 @@ The goal is to build a complete analytics pipeline — from raw data to business
 🎯 Objectives
 
 Analyze customer behavior and order patterns.
+what !
 
 Identify top-performing products, categories, and regions.
 
